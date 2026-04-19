@@ -2,8 +2,9 @@
 
 Generatore di password da riga di comando.
 
-## Fatto da Francesco Nole
-## Con l'aiuto dell'intelligenza artificiale
+Progetto realizzato con supporto di Intelligenza Artificiale (AI-assisted development): l’AI è stata usata per accelerare la stesura iniziale e la documentazione; scelte di sicurezza, revisione e test manuali sono stati effettuati da me.
+
+## FAtto con l'aiuto dell'intelligenza artificiale
 
 ## Requisiti
 - .NET SDK (se vuoi compilare da sorgente)
