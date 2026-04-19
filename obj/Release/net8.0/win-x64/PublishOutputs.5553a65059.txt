@@ -1,0 +1,2 @@
+C:\Users\fnole\Desktop\Sharp_Two\pwgen\bin\Release\net8.0\win-x64\publish\pwgen.pdb
+C:\Users\fnole\Desktop\Sharp_Two\pwgen\bin\Release\net8.0\win-x64\publish\pwgen.exe
