@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pwgen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6fc7c0431f2acd22286730b67202b5834ec0e911")]
 [assembly: System.Reflection.AssemblyProductAttribute("pwgen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pwgen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
